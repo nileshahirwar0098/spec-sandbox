@@ -1,0 +1,12 @@
+{
+  "/v1/customers": [
+    { "id": "cus_seed_acme", "name": "Acme Traders", "email": "accounts@acme.example" },
+    { "id": "cus_seed_globex", "name": "Globex", "email": "ap@globex.example" }
+  ],
+  "/v1/products": [
+    { "id": "prod_seed_support", "name": "Support plan" }
+  ],
+  "/v1/prices": [
+    { "id": "price_seed_support", "product": "prod_seed_support", "unit_amount": 4900, "currency": "usd" }
+  ]
+}

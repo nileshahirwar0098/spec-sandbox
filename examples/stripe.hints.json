@@ -1,0 +1,14 @@
+{
+  "order": "newest_first",
+  "collections": {
+    "/v1/customers": { "id_prefix": "cus_" },
+    "/v1/products": { "id_prefix": "prod_" },
+    "/v1/prices": { "id_prefix": "price_" },
+    "/v1/invoices": { "id_prefix": "in_", "defaults": { "status": "draft" } }
+  },
+  "effects": {
+    "POST /v1/invoices/{invoice}/finalize": { "set": { "status": "open" } },
+    "POST /v1/invoices/{invoice}/pay": { "set": { "status": "paid" } },
+    "POST /v1/invoices/{invoice}/void": { "set": { "status": "void" } }
+  }
+}
